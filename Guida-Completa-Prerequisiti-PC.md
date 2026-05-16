@@ -1,5 +1,3 @@
-# Guida Completa Prerequisiti PC
-
 Questa guida ti prepara un PC Windows per fare sviluppo "vibe coding" con VS Code + Cline su un progetto Unity destinato a Meta Quest.
 
 Obiettivo pratico:
